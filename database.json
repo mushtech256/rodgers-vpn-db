@@ -1,0 +1,34 @@
+{
+  "users": {
+    "rodgers": {
+      "pass": "1234",
+      "expiry": "Expiry: January 15, 2027 | 30 Days",
+      "active": true
+    },
+    "vip1": {
+      "pass": "uganda256",
+      "expiry": "Expiry: February 20, 2027 | 30 Days",
+      "active": true
+    }
+  },
+  "payloads": [
+    {
+      "id": 1,
+      "avatarClass": "avatar-rodgers",
+      "avatarText": "RODGERS<br>V2RAY",
+      "title": "🇺🇬 C.E.O OF RODGERS TECH ✅",
+      "bold": false,
+      "sub": "Premium Payload",
+      "uri": "vless://b831381d-6324-4d53-ad4f-8cda48b30811@ug1.rodgersvpn.com:443?type=ws&security=tls#RODGERS-CEO"
+    },
+    {
+      "id": 2,
+      "avatarClass": "avatar-airtel",
+      "avatarText": "<i class='fas fa-wave-square' style='display:block;font-size:11px;'></i>airtel",
+      "title": "🇺🇬 Airtel RodgersTech256 ✅",
+      "bold": false,
+      "sub": "Premium Payload",
+      "uri": "vless://b831381d-6324-4d53-ad4f-8cda48b30811@airtel-ug.rodgersvpn.com:443?type=ws&security=tls#RODGERS-AIRTEL"
+    }
+  ]
+}
